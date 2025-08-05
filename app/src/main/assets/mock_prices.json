@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Amul Milk 500ml",
+    "localPrice": 28,
+    "blinkitPrice": 30,
+    "zeptoPrice": 29,
+    "instamartPrice": 31,
+    "unit": "per pack"
+  },
+  {
+    "name": "Tomato",
+    "localPrice": 20,
+    "blinkitPrice": 25,
+    "zeptoPrice": 23,
+    "instamartPrice": 26,
+    "unit": "per kg"
+  },
+  {
+    "name": "Potato",
+    "localPrice": 18,
+    "blinkitPrice": 20,
+    "zeptoPrice": 19,
+    "instamartPrice": 21,
+    "unit": "per kg"
+  }
+]
